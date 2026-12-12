@@ -1,0 +1,98 @@
+[
+  {
+    "id": "meadow-days",
+    "name": "Meadow Days",
+    "category": "calendars",
+    "price": 649,
+    "tag": "Countryside",
+    "description": "A winding path, a sunlit cottage and a garden full of daisies. Turn the page each month for a fresh view of the countryside.",
+    "image": "assets/meadow-days.webp",
+    "featured": true,
+    "active": true,
+    "details": "2027 desk calendar · 12 illustrated months · 15 × 18 cm · Wire binding and fold-out stand"
+  },
+  {
+    "id": "love-you",
+    "name": "Love You",
+    "category": "greeting-cards",
+    "price": 149,
+    "tag": "Love",
+    "description": "A little rabbit has gathered all the hearts it can carry. Slip a handwritten note inside for a favourite person.",
+    "image": "assets/love-you.webp",
+    "featured": true,
+    "active": true,
+    "details": "A6 folded card · Blank inside · 300 gsm matte paper · Includes a matching envelope"
+  },
+  {
+    "id": "moonlit-lake",
+    "name": "Moonlit Lake",
+    "category": "calendars",
+    "price": 699,
+    "tag": "Night skies",
+    "description": "Follow a tiny boat from dusk to dawn through twelve quiet scenes of mountains, still water and starry skies.",
+    "image": "assets/moonlit-lake.webp",
+    "featured": true,
+    "active": true,
+    "details": "2027 desk calendar · 12 illustrated months · 15 × 18 cm · Wire binding and fold-out stand"
+  },
+  {
+    "id": "birthday-bear",
+    "name": "Birthday Bear",
+    "category": "greeting-cards",
+    "price": 179,
+    "tag": "Birthday",
+    "description": "One bear, a very ambitious cake and a handful of confetti. There’s plenty of room inside for an embarrassing birthday memory.",
+    "image": "assets/birthday-bear.webp",
+    "featured": true,
+    "active": true,
+    "details": "A6 folded card · Blank inside · 300 gsm matte paper · Includes a matching envelope"
+  },
+  {
+    "id": "coastal-days",
+    "name": "Coastal Days",
+    "category": "calendars",
+    "price": 599,
+    "tag": "Seaside",
+    "description": "Red stripes, blue water and a flock of gulls on the breeze. Spend the year visiting illustrated corners of the coast.",
+    "image": "assets/coastal-days.webp",
+    "featured": false,
+    "active": true,
+    "details": "2027 desk calendar · 12 illustrated months · 15 × 18 cm · Wire binding and fold-out stand"
+  },
+  {
+    "id": "thank-you",
+    "name": "A Bunch of Thanks",
+    "category": "greeting-cards",
+    "price": 149,
+    "tag": "Thank you",
+    "description": "A small bouquet delivered by a whiskered friend. Add a few words about the little thing they did that made a big difference.",
+    "image": "assets/thank-you.webp",
+    "featured": false,
+    "active": true,
+    "details": "A6 folded card · Blank inside · 300 gsm matte paper · Includes a matching envelope"
+  },
+  {
+    "id": "wild-garden",
+    "name": "Wild Garden",
+    "category": "calendars",
+    "price": 749,
+    "tag": "Nature",
+    "description": "Look closely among the leaves. Each month brings a new animal to discover in this leafy illustrated calendar.",
+    "image": "assets/wild-garden.webp",
+    "featured": false,
+    "active": true,
+    "details": "2027 desk calendar · 12 illustrated months · 15 × 18 cm · Wire binding and fold-out stand"
+  },
+  {
+    "id": "miss-you",
+    "name": "Miss You",
+    "category": "greeting-cards",
+    "price": 159,
+    "tag": "Friendship",
+    "description": "For the friend you wish lived a little closer. Two small birds carry a message across the miles.",
+    "image": "assets/miss-you.webp",
+    "featured": false,
+    "active": true,
+    "details": "A6 folded card · Blank inside · 300 gsm matte paper · Includes a matching envelope"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "jupiter-novels",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  }
+}
